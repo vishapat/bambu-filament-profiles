@@ -1,0 +1,21 @@
+{
+    "type": "process",
+    "name": "PETG Slow First Layer @BBL P2S 0.6 nozzle",
+    "inherits": "0.24mm Balanced Quality @BBL P2S 0.6 nozzle",
+    "from": "User",
+    "version": "2.3.0.2",
+    "print_settings_id": "PETG Slow First Layer @BBL P2S 0.6 nozzle",
+    "compatible_printers": [
+        "Bambu Lab P2S 0.6 nozzle"
+    ],
+    "initial_layer_speed": [
+        "25",
+        "25",
+        "25"
+    ],
+    "initial_layer_infill_speed": [
+        "30",
+        "30",
+        "30"
+    ]
+}
