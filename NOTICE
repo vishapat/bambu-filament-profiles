@@ -1,0 +1,19 @@
+Bambu filament profiles
+Original repository contributions are licensed under Apache License 2.0,
+to the extent contributors hold the applicable rights.
+
+KINGROON PETG Basic supplied the original baseline for the community V2
+tuning. Source https://kingroon.com/blogs/3d-print-101/presets-for-kingroon-filaments
+The original manufacturer files contained no explicit license notice.
+This notice does not grant rights to third-party material.
+
+Bambu Lab supplies the externally installed Generic PLA, Generic PETG and
+process parents referenced by these user presets.
+Source https://github.com/bambulab/BambuStudio
+External Bambu profiles retain their upstream licensing.
+
+VIOXY Matte PLA and YOOPAI Matte PLA Plus are user-created presets based
+on Generic PLA and the settings recorded in prior profile work.
+
+Brand names identify printers and materials. No manufacturer endorsement
+or affiliation is claimed.
